@@ -1,5 +1,5 @@
-=Welcome to the learnGit wiki!
+= Welcome to the learnGit wiki!
 
-==Heading Level 1
+== Heading Level 1
 
 
